@@ -1,0 +1,208 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+  /* Responsive */
+  @media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+ }
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: #fff;
+    color: #000;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-y: scroll;
+  }
+.ope1a{
+    margin-left: 10px;
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    align-items: center;
+    padding: 25px;
+    justify-content: left;
+}
+.navbar{
+    display: flex;
+    background-color: lightsteelblue;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding:  20px  40px;
+}
+ul{
+    display: flex;
+    gap: 40px;
+}
+li{
+    list-style: none;
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+  /* Responsive */
+  @media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+ }
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: #fff;
+    color: #000;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-y: scroll;
+  }
+.ope1a{
+    margin-left: 10px;
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    align-items: center;
+    padding: 25px;
+    justify-content: left;
+}
+.navbar{
+    display: flex;
+    background-color: lightsteelblue;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding:  20px  40px;
+}
+ul{
+    display: flex;
+    gap: 40px;
+}
+li{
+    list-style: none;
+}
+/*
+nav {
+    padding: 25px;
+    justify-content: space-between;
+    display: flex;
+    text-align: center;
+    gap: 10px;
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5f5f3;
+    padding: 14px 16px;
+    font-feature-settings: "liga" 0;
+    user-select: none;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    opacity: 0.8;
+}*/
+
+img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(2deg);
+    width: 400px;
+    height: 600px;
+    position: relative;
+    margin-left: 370px;
+    padding-top: 100px;
+}
+.travel{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-color: #f5f5f5;
+    color: #000000;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    padding: 100px;
+}
+.tra{
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    font-size: xx-large;
+}
+.vel{
+    font-size: larger;
+    font-family: 'Times New Roman', serif;
+    text-align: center;
+}
+.mg1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(-2deg);
+    width: 400px;
+    height: 600px;
+    position: relative;
+    margin-left: 370px;
+    padding-top: 100px;  
+    left: 0;
+}
+.mg2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(2deg);
+    width: 400px;
+    height: 600px;
+    position: relative;
+    margin-left: 370px;
+    padding-top: 100px;  
+    left: 50px;
+}
+.stack{
+    width: 300px;
+    margin: 20px;
+}
+.stack img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f0f0f0;
+}
+.ope2{
+    background-color: #f5f5f5;
+    background-position: center;
+    background-size: cover;
+    color: #000000;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    padding: 20%;
+}
+.btn{
+    padding: 20px;
+    background-color: lightsteelblue;
+    border-radius: 20px;
+    border: none;
+    text-decoration: none;
+}
+.date-time{
+    text-align: center;
+    font-size: 30px;
+    background-color: lightsteelblue;
+}

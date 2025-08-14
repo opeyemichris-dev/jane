@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+  /* Responsive */
+  @media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+ }
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: #fff;
+    color: #000;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-y: scroll;
+  }
+.ope1a{
+    margin-left: 10px;
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    align-items: center;
+    padding: 25px;
+    justify-content: left;
+}
+.navbar{
+    display: flex;
+    background-color: lightsteelblue;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding:  20px  40px;
+}
+ul{
+    display: flex;
+    gap: 40px;
+}
+li{
+    list-style: none;
+}
+.roof{
+    background-image: url(/assets/img/the\ roof.png);
+    background-size: cover;
+    color: white;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    padding: 400px;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding-left: 40px;
+    padding-right: 40px;
+    align-items: center;
+}
+
+.invite {
+    width: 100%;
+    height: 100%;
+    background-color: lightsteelblue;
+    color: #fff;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 45px;
+}
+
+
+
+.btn1{
+    margin-top: 30px;
+    padding: 25px;
+    width: 70%;
+    background-color: lightcyan;
+    border-radius: 35px;
+    border: none;
+    text-decoration: none;
+}
