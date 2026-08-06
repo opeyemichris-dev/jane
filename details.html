@@ -1,131 +1,282 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/details.css">
-    <title>DETAILS</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Details | Jenny &amp; Jackson</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/details.css" />
 </head>
 
 <body>
-    <header>
-        <nav class="navbar">
-            <div class="ope1a">
-                <h1 style="font-family: Arial, sans-serif;">J&J</h1>
-                <p>June 23rd, 2025</p>
+
+  <!-- NAVBAR -->
+  <div class="jj-nav-wrap">
+    <nav class="jj-navbar navbar navbar-expand-lg">
+      <a class="jj-brand" href="index.html">
+        <span class="brand-monogram">J&amp;J</span>
+        <span class="brand-sep">·</span>
+        <span class="brand-date">Sept 20, 2025</span>
+      </a>
+      <button class="navbar-toggler jj-toggler ms-auto" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto jj-nav-links">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="story.html">Our Story</a></li>
+          <li class="nav-item"><a class="nav-link active" href="details.html">Details</a></li>
+          <li class="nav-item"><a class="nav-link jj-rsvp-pill" href="index.html#rsvp">RSVP</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero details-hero d-flex align-items-center justify-content-center text-center text-white">
+    <div class="hero-overlay"></div>
+    <div class="position-relative z-1">
+      <p class="hero-pre">Everything you need to know</p>
+      <h1 class="page-hero-title">The Details</h1>
+      <div class="divider-line mx-auto mt-3" style="background:rgba(255,255,255,0.6);"></div>
+    </div>
+  </section>
+
+  <!-- INVITATION BANNER -->
+  <section class="invitation-banner py-5 text-center">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <p class="section-pre">You're invited</p>
+          <h2 class="section-heading">Together with their families</h2>
+          <div class="divider-line mx-auto my-4"></div>
+          <p class="invite-text">
+            Jenny Marie Collins<br />
+            <em>&amp;</em><br />
+            Jackson Thomas Reed<br />
+          </p>
+          <p class="invite-sub mt-3">
+            request the honour of your presence at the celebration of their marriage.
+          </p>
+          <a href="index.html#rsvp" class="btn jj-btn-solid mt-4">RSVP Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENUE IMAGE -->
+  <div class="venue-img-wrap">
+    <img src="assets/img/the building.png" alt="The Golden Elm Manor" class="venue-full-img" />
+    <div class="venue-img-caption">
+      <span>The Golden Elm Manor &nbsp;·&nbsp; St. Augustine, NY</span>
+    </div>
+  </div>
+
+  <!-- CEREMONY & RECEPTION -->
+  <section class="py-6">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-pre">Save the date</p>
+          <h2 class="section-heading">Schedule</h2>
+          <div class="divider-line mx-auto mt-3"></div>
+        </div>
+      </div>
+      <div class="row g-4 justify-content-center">
+
+        <!-- Ceremony -->
+        <div class="col-md-5">
+          <div class="schedule-card h-100 text-center p-4 p-lg-5 rounded-4">
+            <div class="schedule-icon-wrap mb-3">
+              <i class="bi bi-flower1"></i>
             </div>
-            <ul>
-                <li><a href="/index.html">HOME</a></li>
-                <li><a href="/story.html">OUR STORY</a>
-                </li>
-                <li><a href="/details.html">DETAILS</a></li>
-                <li><a href="#rsvp">RSVP</a></li>
+            <h4 class="schedule-title">Ceremony</h4>
+            <ul class="schedule-list list-unstyled mt-3">
+              <li><i class="bi bi-calendar3 me-2"></i>Saturday, September 20, 2025</li>
+              <li><i class="bi bi-clock me-2"></i>4:30 PM</li>
+              <li><i class="bi bi-geo-alt me-2"></i>The Golden Elm Manor</li>
+              <li class="text-muted small">St. Augustine, New York</li>
             </ul>
-
-        </nav>
-    </header>
-    <!-- <section>
-        <div class="container">
-            <div class="roof">
-                <h1>THE DETAILS</h1>
-            </div>
-    </section>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <section>
-        <div class="container">
-            <div class="invite" id="invite">
-            <div>
-                <div class="invite-text"><h2>We invite you to our wedding at Golden Elm <br>
-                    Manor, an enchanting place where towering <br>
-                    elms meet candlelit pathways. And where <br>
-                    our next adventure begins.
-                </h2></div>
-                <div><button class="btn1"><a href="#rsvp">RSVP</a></button></div>
-            </div>
-        </div>
+          </div>
         </div>
 
-    </section>
-    <div class="img">
-        <img src="assets/img/the building.png" alt="">
+        <!-- Reception -->
+        <div class="col-md-5">
+          <div class="schedule-card h-100 text-center p-4 p-lg-5 rounded-4">
+            <div class="schedule-icon-wrap mb-3">
+              <i class="bi bi-music-note-beamed"></i>
+            </div>
+            <h4 class="schedule-title">Reception</h4>
+            <ul class="schedule-list list-unstyled mt-3">
+              <li><i class="bi bi-calendar3 me-2"></i>Same evening</li>
+              <li><i class="bi bi-clock me-2"></i>6:00 PM – Midnight</li>
+              <li><i class="bi bi-geo-alt me-2"></i>The Golden Elm Manor</li>
+              <li class="text-muted small">Grand Ballroom</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
     </div>
-    <section>
-        <main class="container" role="main">
-            <div class="a">
-                <h2><span class="card-text">Date:
-                        Saturday, September 20, 2025
-                        <br>
-                        Venue:
-                        The Golden Elm Manor, St. Augustine, NY
-                        <br>
-                        Ceremony Begins:
-                        4:30 PM
-                        <br>
-                        Reception:
-                        6:00 PM – Midnight
-                </h2>
-                </span>
-                <br>
-                <h2>
-                    <span class="card-text">Musical Guest:
-                        The Starlight Quartet, followed by a surprise jazz ensemble.
-                        <br>
-                        Dinner:
-                        A seasonal farm-to-table menu featuring dishes inspired by our favorite travels.
+  </section>
 
-                    </span>
-                </h2>
+  <!-- DINING & ENTERTAINMENT -->
+  <section class="dining-section py-6">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-pre">An evening to remember</p>
+          <h2 class="section-heading">Dining &amp; Entertainment</h2>
+          <div class="divider-line mx-auto mt-3"></div>
+        </div>
+      </div>
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <img src="assets/img/the green floor.png" alt="Dining" class="img-fluid rounded-4 shadow" />
+        </div>
+        <div class="col-md-6">
+          <div class="ps-md-4">
+            <div class="dining-item mb-4">
+              <h5><i class="bi bi-fork-knife me-2 text-accent"></i>Dinner</h5>
+              <p class="text-muted">A seasonal farm-to-table menu featuring dishes inspired by our favourite travels —
+                crafted by award-winning chef Marcus Green.</p>
             </div>
-        </main>
-    </section>
-    <section>
-        <img src="assets/img/the green floor.png" alt="">
-        <h2 class="new">TRAVEL & STAY</h2>
-    </section>
-    <section>
-        <div class="tag1">
-            <h3>Golden Elm Manor is a 90-minute <br>
-                train ride from Grand Central <br>
-                Station, with direct routes to St. Augustine. Complimentary<br>
-                shuttles will be available from the <br>
-                station to the T.
-
-            </h3>
-            <img src="assets/img/7 flowers.png" alt="">
+            <div class="dining-item mb-4">
+              <h5><i class="bi bi-vinyl me-2 text-accent"></i>Music</h5>
+              <p class="text-muted">The Starlight Quartet will set the mood during cocktail hour, followed by a surprise
+                jazz ensemble to keep the night alive.</p>
+            </div>
+            <div class="dining-item mb-4">
+              <h5><i class="bi bi-camera me-2 text-accent"></i>Photography</h5>
+              <p class="text-muted">We kindly ask guests to keep phones away during the ceremony so we can all be fully
+                present. Our photographers will capture every moment.</p>
+            </div>
+            <div class="dining-item">
+              <h5><i class="bi bi-suit-heart me-2 text-accent"></i>Dress Code</h5>
+              <p class="text-muted">Black tie optional. We'd love to see you dressed up — think garden party elegance.
+                Please avoid white and ivory.</p>
+            </div>
+          </div>
         </div>
-        <div class="tag2">
-            <h3>We’ve reserved charming <br>
-                accommodations at The <br>
-                Wildflower Inn – Cozy & quaint,<br>
-                right in town. The Fox & Finch <br>
-                Manor – A historic stay just <br>
-                minutes from the venue.
-            </h3>
-            <img src="assets/img/the chair.png" alt="">
-        </div>
-    </section>
-    <div class="ope2">
-        <h1 class="reg">REGISTRY</h1>
-        <br>
-        <h3 class="h3">Your presence is the most cherished gift.Should you wish to <br>
-            contribute, we've created a honeymoon registry to help us <br>
-            embark on a memorable adventure to the Amalfi Coast.
-
-        </h3>
-        <button class="btn"><a href="#registry">GO TO REGISTRY</a></button>
+      </div>
     </div>
-    </section>
-    <section class="date-time">
-        <h1 class="j">J&J</h1>
-        <br>
-        <h2 class="date">Saturday, <br>September 20,2025</h2>
-    </section>-->
+  </section>
+
+  <!-- TRAVEL & STAY -->
+  <section class="travel-section py-6">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-pre">Getting there &amp; settling in</p>
+          <h2 class="section-heading">Travel &amp; Accommodation</h2>
+          <div class="divider-line mx-auto mt-3"></div>
+        </div>
+      </div>
+      <div class="row g-4">
+
+        <!-- Getting There -->
+        <div class="col-md-6">
+          <div class="travel-card h-100 rounded-4 p-4 p-lg-5">
+            <div class="travel-icon-wrap mb-3">
+              <i class="bi bi-train-front"></i>
+            </div>
+            <h4 class="mb-3">Getting There</h4>
+            <p>Golden Elm Manor is a <strong>90-minute train ride</strong> from Grand Central Station, with direct
+              routes to St. Augustine.</p>
+            <p>Complimentary shuttles will run every 30 minutes from the St. Augustine station to the venue, starting at
+              3:00 PM.</p>
+            <p class="text-muted small mb-0"><i class="bi bi-car-front me-1"></i>Parking is also available on site for
+              those driving.</p>
+          </div>
+        </div>
+
+        <!-- Where to Stay -->
+        <div class="col-md-6">
+          <div class="travel-card h-100 rounded-4 p-4 p-lg-5">
+            <div class="travel-icon-wrap mb-3">
+              <i class="bi bi-house-heart"></i>
+            </div>
+            <h4 class="mb-3">Where to Stay</h4>
+            <p>We've reserved a block of rooms at two lovely spots — mention <em>"Jenny &amp; Jackson's wedding"</em>
+              when booking.</p>
+            <ul class="stay-list list-unstyled mt-3">
+              <li class="mb-3">
+                <strong>The Wildflower Inn</strong>
+                <span class="badge bg-accent ms-2">Recommended</span>
+                <p class="text-muted small mb-0">Cosy &amp; quaint, right in town. A 5-minute walk to the venue.</p>
+              </li>
+              <li>
+                <strong>The Fox &amp; Finch Manor</strong>
+                <p class="text-muted small mb-0">A historic stay just minutes from the venue, perfect for families.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Photos row -->
+      <div class="row g-3 mt-4">
+        <div class="col-4">
+          <img src="assets/img/7 flowers.png" alt="Flowers" class="img-fluid rounded-3 shadow-sm travel-photo" />
+        </div>
+        <div class="col-4">
+          <img src="assets/img/the chair.png" alt="Venue Chair" class="img-fluid rounded-3 shadow-sm travel-photo" />
+        </div>
+        <div class="col-4">
+          <img src="assets/img/the roof.png" alt="The Roof" class="img-fluid rounded-3 shadow-sm travel-photo" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTRY -->
+  <section class="registry-section py-6 text-center" id="registry">
+    <div class="registry-overlay"></div>
+    <div class="container position-relative z-1">
+      <p class="registry-pre">A note from us</p>
+      <h2 class="registry-heading">Registry</h2>
+      <div class="divider-line mx-auto my-4"></div>
+      <p class="registry-body mx-auto">
+        Your presence is the most cherished gift. Should you wish to contribute,
+        we've created a honeymoon registry to help us embark on a memorable
+        adventure to the <strong>Amalfi Coast</strong>.
+      </p>
+      <a href="#registry" class="btn jj-btn-solid mt-3">Go to Registry</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="jj-footer text-center py-5">
+    <p class="footer-monogram">J &amp; J</p>
+    <p class="footer-date">Saturday, September 20, 2025</p>
+    <p class="footer-venue">The Golden Elm Manor · St. Augustine, New York</p>
+    <p class="footer-copy mt-4">&copy; 2025 Jenny &amp; Jackson. Made with <i
+        class="bi bi-heart-fill text-danger"></i>by <a href="https://www.jennyjacksonwedding.com" target="_blank"
+        style="text-decoration: none;">Jenny &amp; Jackson</a>.
+    </p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      document.querySelector('.jj-navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+  </script>
+
 </body>
 
-</html
+</html>

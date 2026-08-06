@@ -1,74 +1,244 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>STORY</title>
-    <link rel="stylesheet" href="assets/css/story.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story | Jenny &amp; Jackson</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/story.css" />
 </head>
+
 <body>
-    <header>
-        <nav class="navbar">
-            <div class="ope1a">
-                <h1 style="font-family: Arial, sans-serif;">J&J</h1>
-                <p>June 23rd, 2025</p>
-            </div>
-            <ul>
-                <li><a href="/index.html">HOME</a></li>
-                <li><a href="/story.html">OUR STORY</a>
-                </li>
-                <li><a href="/details.html">DETAILS</a></li>
-                <li><a href="#rsvp">RSVP</a></li>
-            </ul>
 
-        </nav>
-    </header>
-    <div class="flex-container">
-    <img src="assets/img/j&j picture.png" alt="Centered Image">
-    </div>
-    <br>
-    <section>
-        <div class="travel">
-        <h1 class="tra">Where The Wild Things Wed</h1>
-        <br>
-        <h3 class="vel">We met at an art walk in Seattle, literally bumping into each <br>
-             other.We started hiking together, a lot. We both love the PNW, <br>
- the mountains, the coast, everything. We’d be out on trails, just <br>
-hanging out, talking around a fire. It clicked. We were on the <br>
-same wavelength. One time, we were hiking and I complained <br>
-about my boots and Jenny just stopped and started tying my <br>
-laces for me. That's when I knew. It wasn't some grand gesture.It<br>
-was just...us.</h3>
-<br>
-<h3 class="vel">
-We’ve built a life together. It’s chill, it’s real. We love low-key <br>
-adventures, but also appreciate good wine with friends. From those <br>
-first hikes to figuring out life together under countless <br>
-starry skies, we've always found our best moments in the wild.
-</h3>
-<section>
-    <img src="assets/img/firework.png" class="mg1" alt="image">
-    <img src="assets/img/sunshine.png" class="mg2" alt="image">
-    </div>
-</div>
-    </div>
-</section>
-</div>
-    </section>
+  <!-- NAVBAR -->
+  <div class="jj-nav-wrap">
+    <nav class="jj-navbar navbar navbar-expand-lg">
+      <a class="jj-brand" href="index.html">
+        <span class="brand-monogram">J&amp;J</span>
+        <span class="brand-sep">·</span>
+        <span class="brand-date">Sept 20, 2025</span>
+      </a>
+      <button class="navbar-toggler jj-toggler ms-auto" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto jj-nav-links">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="story.html">Our Story</a></li>
+          <li class="nav-item"><a class="nav-link" href="details.html">Details</a></li>
+          <li class="nav-item"><a class="nav-link jj-rsvp-pill" href="index.html#rsvp">RSVP</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
 
-<section>
-    <div class="ope2">
-    <h3 class="h3">It feels right to celebrate surrounded by the people who get us.<br>
-        We're stoked to start this next chapter with you.<br>
-        <br>
-        Onward and upward to the next adventure! </h3>
-      <button class="btn"><a href="#registry">RSVP</a></button>  
+  <!-- PAGE HERO -->
+  <section class="page-hero story-hero d-flex align-items-center justify-content-center text-center text-white">
+    <div class="hero-overlay"></div>
+    <div class="position-relative z-1">
+      <p class="hero-pre">Jenny &amp; Jackson</p>
+      <h1 class="page-hero-title">Our Story</h1>
+      <div class="divider-line mx-auto mt-3" style="background:rgba(255,255,255,0.6);"></div>
+    </div>
+  </section>
+
+  <!-- COUPLE PHOTO + INTRO -->
+  <section class="py-6">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 text-center">
+          <div class="couple-photo-wrap">
+            <img src="assets/img/j&j picture.png" alt="Jenny and Jackson"
+              class="couple-photo img-fluid rounded-4 shadow-lg" />
+          </div>
         </div>
-    </section>
-<section class="date-time">
-    <h1 class="j">J&J</h1>
-    <br>
-    <h2 class="date">Saturday, <br>September 20,2025</h2>
-</section>
+        <div class="col-lg-7">
+          <p class="section-pre">How it all began</p>
+          <h2 class="section-heading">Where the Wild Things Wed</h2>
+          <div class="divider-line my-4"></div>
+          <p class="story-body">
+            We met at an art walk in Seattle — literally bumping into each other. Neither of us planned on staying long,
+            but we ended up talking for hours. That was it.
+          </p>
+          <p class="story-body">
+            We started hiking together, a lot. We both love the Pacific Northwest — the mountains, the coast,
+            everything. We'd be out on trails, just hanging out, talking around a fire. It clicked. We were on the same
+            wavelength.
+          </p>
+          <p class="story-body">
+            One time, we were hiking and I complained about my boots and Jenny just stopped and started tying my laces
+            for me. That's when I knew. It wasn't some grand gesture. It was just... us.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline-section py-6">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-pre">The journey so far</p>
+          <h2 class="section-heading">Our Timeline</h2>
+          <div class="divider-line mx-auto mt-3"></div>
+        </div>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="bi bi-map"></i></div>
+          <div class="timeline-content rounded-4 shadow-sm p-4">
+            <span class="timeline-year">2019</span>
+            <h5>The Art Walk, Seattle</h5>
+            <p class="text-muted mb-0">A bumped-into stranger at a gallery opening turned into a four-hour conversation
+              and an exchanged number.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-item-right">
+          <div class="timeline-dot"><i class="bi bi-tree"></i></div>
+          <div class="timeline-content rounded-4 shadow-sm p-4">
+            <span class="timeline-year">2020</span>
+            <h5>Our First Hike</h5>
+            <p class="text-muted mb-0">Mount Rainier was our first real adventure together. We got lost twice. It was
+              perfect.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="bi bi-house-heart"></i></div>
+          <div class="timeline-content rounded-4 shadow-sm p-4">
+            <span class="timeline-year">2022</span>
+            <h5>Moving In Together</h5>
+            <p class="text-muted mb-0">A cosy apartment in Capitol Hill with a rooftop view of the city. We adopted a
+              rescue dog named Biscuit.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-item-right">
+          <div class="timeline-dot"><i class="bi bi-stars"></i></div>
+          <div class="timeline-content rounded-4 shadow-sm p-4">
+            <span class="timeline-year">2024</span>
+            <h5>The Proposal</h5>
+            <p class="text-muted mb-0">Under a sky full of stars on our favourite trail in Olympic National Park,
+              Jackson got down on one knee. She said yes before he finished the question.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="bi bi-suit-heart-fill"></i></div>
+          <div class="timeline-content rounded-4 shadow-sm p-4">
+            <span class="timeline-year">2025</span>
+            <h5>The Wedding</h5>
+            <p class="text-muted mb-0">September 20th. The Golden Elm Manor. Surrounded by the people who love us most.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="gallery-section py-6">
+    <div class="container">
+      <div class="row justify-content-center text-center mb-5">
+        <div class="col-lg-6">
+          <p class="section-pre">Moments together</p>
+          <h2 class="section-heading">A Few of Our Favourites</h2>
+          <div class="divider-line mx-auto mt-3"></div>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-4">
+          <div class="gallery-item overflow-hidden rounded-3">
+            <img src="assets/img/firework.png" alt="Firework" class="img-fluid gallery-img" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="gallery-item overflow-hidden rounded-3">
+            <img src="assets/img/sunshine.png" alt="Sunshine" class="img-fluid gallery-img" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="gallery-item overflow-hidden rounded-3">
+            <img src="assets/img/the flower.png" alt="Flower" class="img-fluid gallery-img" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="gallery-item overflow-hidden rounded-3">
+            <img src="assets/img/7 flowers.png" alt="7 Flowers" class="img-fluid gallery-img" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="gallery-item overflow-hidden rounded-3">
+            <img src="assets/img/the hand.png" alt="Hands" class="img-fluid gallery-img" />
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="gallery-item overflow-hidden rounded-3">
+            <img src="assets/img/single flower.png" alt="Single Flower" class="img-fluid gallery-img" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING QUOTE -->
+  <section class="closing-section py-6 text-center">
+    <div class="closing-overlay"></div>
+    <div class="container position-relative z-1">
+      <blockquote class="closing-quote">
+        <p>
+          "We've built a life together. It's chill, it's real. We love low-key adventures,
+          but also appreciate good wine with friends. From those first hikes to figuring out
+          life together under countless starry skies, we've always found our best moments in the wild."
+        </p>
+        <footer>— Jackson</footer>
+      </blockquote>
+      <div class="divider-line mx-auto my-5" style="background:rgba(255,255,255,0.4);"></div>
+      <p class="closing-invite">
+        It feels right to celebrate surrounded by the people who get us.<br />
+        We're stoked to start this next chapter with you.<br />
+        <em>Onward and upward to the next adventure!</em>
+      </p>
+      <a href="index.html#rsvp" class="btn jj-btn-outline mt-4">RSVP Now</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="jj-footer text-center py-5">
+    <p class="footer-monogram">J &amp; J</p>
+    <p class="footer-date">Saturday, September 20, 2025</p>
+    <p class="footer-venue">The Golden Elm Manor · St. Augustine, New York</p>
+    <p class="footer-copy mt-4">&copy; 2025 Jenny &amp; Jackson. Made with <i class="bi bi-heart-fill text-danger"></i>
+      by <a href="https://www.jennyjacksonwedding.com" target="_blank" style="text-decoration: none;">Jenny &amp;
+        Jackson</a>.
+    </p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      document.querySelector('.jj-navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+  </script>
+
 </body>
+
 </html>
